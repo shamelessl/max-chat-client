@@ -1,6 +1,10 @@
-# Текстовый чат MAX на GREEN-API
+# MAX Chat
 
-Локальный прототип на React и Node.js для MAX через GREEN-API. Он проверяет состояние инстанса, отправляет текст и получает входящие уведомления через HTTP API. GREEN-API использует единый формат `waInstance` для MAX, WhatsApp и Telegram.
+<img src=".github/cover.png" alt="MAX Chat: список чатов и переписка" width="100%">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/React.svg?variant=secondary&font=geist&logo=react&mode=dark"><img alt="React" src="https://shieldcn.dev/badge/React.svg?variant=secondary&font=geist&logo=react&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/TypeScript.svg?variant=secondary&font=geist&logo=typescript&mode=dark"><img alt="TypeScript" src="https://shieldcn.dev/badge/TypeScript.svg?variant=secondary&font=geist&logo=typescript&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Node.js.svg?variant=secondary&font=geist&logo=nodedotjs&mode=dark"><img alt="Node.js" src="https://shieldcn.dev/badge/Node.js.svg?variant=secondary&font=geist&logo=nodedotjs&mode=light"></picture>
+
+Веб-чат для мессенджера MAX, работает через GREEN-API. Запускается локально: проверяет состояние инстанса, отправляет текст и получает входящие уведомления через HTTP API. GREEN-API использует единый формат `waInstance` для MAX, WhatsApp и Telegram.
 
 ## Запуск для разработки
 
